@@ -24,13 +24,7 @@ git clone <LINK_GITHUB_KAMU>
 cd <NAMA_FOLDER_REPO>
 ```
 
-### 2. Install Dependensi
-Folder `vendor` tidak diikutsertakan dalam repository. Anda wajib menginstal dependensi PHPMailer menggunakan Composer:
-```bash
-composer install
-```
-
-### 3. Konfigurasi Kredensial SMTP
+### 2. Konfigurasi Kredensial SMTP
 Demi keamanan privasi, *App Password* tidak disertakan di dalam kode. Buka file `phpmailer.php` dan sesuaikan kredensial berikut:
 ```php
 $mailer->Username = 'email.kamu@gmail.com';
@@ -38,7 +32,7 @@ $mailer->Password = 'MASUKKAN_APP_PASSWORD_DI_SINI';
 ```
 *Catatan: Pastikan untuk mengubah kembali password menjadi placeholder sebelum melakukan commit/push ke repository publik.*
 
-### 4. Menjalankan Aplikasi
+### 3. Menjalankan Aplikasi
 1. Pindahkan folder proyek ke direktori server lokal (misalnya `htdocs` untuk XAMPP).
 2. Jalankan module Apache.
 3. Akses form melalui browser di URL: `http://localhost/<NAMA_FOLDER_REPO>/index.php`
